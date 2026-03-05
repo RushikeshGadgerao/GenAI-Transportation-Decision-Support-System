@@ -136,7 +136,9 @@ CSS	Styling
 JavaScript	Frontend interaction
 JSON	Data storage
 AI Logic	Transportation decision support
+
 ⚙️ Installation & Setup
+
 1️⃣ Clone the Repository
 git clone https://github.com/RushikeshGadgerao/GenAI-Transportation-Decision-Support-System.git
 2️⃣ Navigate to Project
