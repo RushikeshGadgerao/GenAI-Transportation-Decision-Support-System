@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Driver Interface</title>
+  <link rel="stylesheet" href="driver.css">
+  <link rel="stylesheet" href="global.css" />
+</head>
+
+<body>
+  <div class="left">
+    <!-- Optional sidebar content -->
+  </div>
+  <div class="right">
+
+    <div class="driver-container">
+
+      <h2>🚚 Driver Route Assistant</h2>
+      <p class="subtitle">
+        Get AI-powered route recommendations for faster and safer delivery.
+      </p>
+
+      <div class="driver-card">
+
+        <div class="form-group">
+          <label>From Location</label>
+          <input id="fromCity" placeholder="City, State">
+        </div>
+
+        <div class="form-group">
+          <label>To Location</label>
+          <input id="toCity" placeholder="City, State">
+        </div>
+
+        <button onclick="getRoute()">Get Best Route</button>
+
+      </div>
+
+      <div class="ai-box">
+        <h3>🤖 AI Route Suggestion</h3>
+        <p id="result">AI route details will appear here.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="menu.js"></script>
+  <script src="driver.js"></script>
+
+</body>
+
+</html>

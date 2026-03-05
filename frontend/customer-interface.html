@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Customer Load Booking</title>
+    <link rel="stylesheet" href="customer-layout.css">
+    <link rel="stylesheet" href="global.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="left"></div>
+
+        <div class="dashboard-container">
+            <main class="content-right">
+
+                <header class="page-header">
+                    <h1>Customer Load Booking</h1>
+                    <p>Enter your shipment details to get AI-powered truck recommendations.</p>
+                </header>
+
+                <!-- ✅ FORM WITH ID -->
+                <section class="booking-card">
+                    <form class="booking-form" id="bookingForm">
+
+                        <div class="input-group">
+                            <label>Load Type</label>
+                            <input id="loadType" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Weight (tons)</label>
+                            <input id="weight" type="number" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>From Location</label>
+                            <input id="from" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>To Location</label>
+                            <input id="to" required>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit Booking</button>
+                    </form>
+                </section>
+
+                <!-- ✅ AI RESULT BOX -->
+                <div id="aiResult" style="display:none; margin-top:20px;">
+                    <h3>🤖 AI Recommendation</h3>
+                    <p><b>Truck:</b> <span id="truck"></span></p>
+                    <p><b>Estimated Cost:</b> ₹<span id="cost"></span></p>
+                    <p><b>Reason:</b> <span id="reason"></span></p>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="menu.js"></script>
+    <script src="customer.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>AI Decision Summary</title>
+
+  <!-- Global + Decision CSS -->
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="Reduce Empty trips .css">
+</head>
+
+<body>
+
+  <!-- LEFT SIDEBAR (same layout as other pages) -->
+  <div class="left">
+    <!-- Sidebar loaded via menu.js -->
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div class="right">
+
+    <div class="decision-container">
+
+      <h2>🧠 Return Load Decision Assistant</h2>
+      <p class="subtitle">
+        AI-generated recommendations to reduce empty return trips and improve profitability.
+      </p>
+
+      <!-- INPUT CARD -->
+      <div class="decision-card">
+
+        <div class="form-group">
+          <label>Delivery Location</label>
+          <input id="location" placeholder="City, State">
+        </div>
+        <p id="match"></p>
+        <button onclick="getDecision()">Get AI Decision Summary</button>
+        </p>
+      </div>
+
+      <!-- AI RESULT -->
+      <div class="ai-box">
+        <h3>🤖 AI Recommendation & Explanation</h3>
+        <pre id="result">
+AI decision summary will appear here.
+        </pre>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="menu.js"></script>
+  <script src="reduce-empty.js"></script>
+
+
+</body>
+
+</html>

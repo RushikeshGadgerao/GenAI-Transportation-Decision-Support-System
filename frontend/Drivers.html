@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Driver Emergency Support</title>
+
+    <!-- Global + Emergency CSS -->
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="driver.css">
+</head>
+
+<body>
+
+    <!-- LEFT SIDEBAR -->
+    <div class="left">
+        <!-- Sidebar loaded using menu.js -->
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="right">
+
+        <div class="emergency-container">
+
+            <h2>🚨 Driver Emergency Assistance</h2>
+            <p class="subtitle">
+                AI-assisted emergency handling to ensure driver safety and minimal delivery disruption.
+            </p>
+
+            <!-- EMERGENCY FORM -->
+            <div class="emergency-card">
+
+                <div class="form-group">
+                    <label>Emergency Type</label>
+                    <select id="type">
+                        <option value="Breakdown">Vehicle Breakdown</option>
+                        <option value="Delay">Unexpected Delay</option>
+                        <option value="Accident">Accident</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Current Location</label>
+                    <input id="location" placeholder="City, Highway, Landmark">
+                </div>
+
+                <button onclick="reportEmergency()">Report Emergency</button>
+
+            </div>
+
+            <!-- AI RESPONSE -->
+            <div class="ai-box">
+                <h3>🤖 AI Emergency Response & Guidance</h3>
+                <pre id="result">
+AI emergency response will appear here.
+        </pre>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="menu.js"></script>
+    <script src="driver_emergency.js"></script>
+
+</body>
+
+</html>
