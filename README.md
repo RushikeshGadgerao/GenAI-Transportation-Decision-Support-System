@@ -92,13 +92,21 @@ Transport owners
 Important frontend files:
 
 frontend/
+
 │
+
 ├── home.html
+
 ├── customer-interface.html
+
 ├── Driver-interface.html
+
 ├── Owner interface.html
+
 ├── Reduce Empty trips.html
+
 ├── *.css
+
 └── *.js
 2️⃣ Backend
 
@@ -115,18 +123,31 @@ transportation processing
 Important backend files:
 
 backend/
+
 │
+
 ├── app.py
+
 ├── ai/
+
 │   ├── customer_booking_ai.py
+
 │   ├── driver_emergency_ai.py
+
 │   ├── owner_ai.py
+
 │   └── reduce_empty_ai.py
+
 │
+
 └── data/
+    
     ├── trucks.json
+    
     ├── routes.json
+    
     ├── emergency_resources.json
+    
     └── driver_contacts.json
 🧩 Technologies Used
 Technology	Purpose
@@ -153,19 +174,33 @@ Open the home.html file in your browser.
 
 📂 Project Structure
 GenAI-Transportation-Decision-Support-System
+
 │
+
 ├── backend
+
 │   ├── app.py
+
 │   ├── ai
+
 │   ├── data
+
 │   └── requirements.txt
+
 │
+
 ├── frontend
+
 │   ├── html pages
+
 │   ├── css files
+
 │   ├── javascript files
+
 │   └── images
+
 │
+
 └── README.md
 🚀 Future Improvements
 
